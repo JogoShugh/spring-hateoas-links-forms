@@ -321,3 +321,7 @@ as the specification: each scenario is one thing a client can count on.
   request body type into its schema.
 - [springdoc-openapi](https://springdoc.org), whose document gives the schemas when a service has it.
 - [HAL-FORMS](https://rwcbook.github.io/hal-forms/) by Mike Amundsen.
+
+## License
+
+[Apache License 2.0](LICENSE).
