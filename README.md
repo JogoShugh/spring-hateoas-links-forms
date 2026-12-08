@@ -314,6 +314,12 @@ as the specification: each scenario is one thing a client can count on.
 
 ## Credits
 
+- [Architectural Styles and the Design of Network-based Software Architectures](https://ics.uci.edu/~fielding/pubs/dissertation/top.htm)
+  by Roy Fielding (2000), the dissertation that defines REST, hypermedia as the engine of
+  application state among its constraints.
+- [REST APIs must be hypertext-driven](https://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven)
+  by Roy Fielding (2008): a client should need nothing but the entry point and the media types,
+  and follow what each answer offers. Forms beside links are one way to give it that.
 - [HAL Schema Forms](https://github.com/jbadeau/hal-schema-forms) by jbadeau, the format every
   form here follows.
 - [HAL](https://datatracker.ietf.org/doc/html/draft-kelly-json-hal) by Mike Kelly.
